@@ -1,4 +1,4 @@
-Request an account from Mike
+Request an account from Riccardo
 
 Login to to the "head" node LCH01
 
