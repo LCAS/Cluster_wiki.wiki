@@ -1,4 +1,4 @@
-The group has a small HPC cluster that is administered by Mike (with considerable help from Dominik and Max). 
+The group has a small HPC cluster that is administered by Riccardo (with considerable help from Harit). 
 
 The cluster is currently located in INB3304
 
