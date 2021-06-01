@@ -134,3 +134,19 @@ device: 0
 
 
 </pre>
+
+### Useful SLURM Commands
+
+* sinfo
+* srun
+* sbatch
+* scancel
+* squeue
+* [More Useful SLURM Commands](https://www.rc.fas.harvard.edu/resources/documentation/convenient-slurm-commands/)
+
+### Explore SLURM 
+
+Tutorials
+
+* (https://thehatteronline.com/2014/11/18/turn-your-workstation-into-a-mini-grid-with-slurm/)
+* (https://www.invik.xyz/work/Slurm-on-Ubuntu-Trusty/)
