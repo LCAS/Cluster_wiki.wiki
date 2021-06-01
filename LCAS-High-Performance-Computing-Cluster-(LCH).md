@@ -9,7 +9,7 @@ It currently comprises four rack boxes (LCH01, LCH02, LCH03 and LCH04) each with
 
 The cluster is setup for TensorFlow and SLURM (see below).
 
-To request any additional software/package/library installations see Mike.
+To request any additional software/package/library installations see Riccardo.
 
 ***
 ## SLURM Cluster Configuration
